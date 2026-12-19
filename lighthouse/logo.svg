@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 320 320" role="img" aria-labelledby="title description">
+  <title id="title">Золотой маяк</title>
+  <desc id="description">Маяк с четырёхлучевой звездой и восходящей волной на тёмно-синем фоне.</desc>
+  <rect id="background" width="320" height="320" fill="#101B2D"/>
+  <circle id="sky" cx="160" cy="160" r="120" fill="#172840"/>
+  <g id="lighthouse" fill="#D6AD60">
+    <path id="roof" d="M111 78 160 47 209 78Z"/>
+    <path id="lantern" d="M120 87H134V127H120Z M186 87H200V127H186Z"/>
+    <path id="star" d="M160 86C163 101 166 104 181 107C166 110 163 113 160 128C157 113 154 110 139 107C154 104 157 101 160 86Z"/>
+    <path id="beam-left" d="M64.758 87 110 102V112L44.627 127A120 120 0 0 1 64.758 87Z"/>
+    <path id="beam-right" d="M255.242 87 210 102V112L275.373 127A120 120 0 0 0 255.242 87Z"/>
+    <path id="tower" d="M108 136H212L204 154H186L189.711 170.144 122.571 203.714 134 154H116Z"/>
+    <path id="base" d="M117.636 225.182 193.629 187.186 205.08 237Q161 256 112.161 249Z"/>
+    <path id="wave" d="M69.673 239C134 286 207 251 267.662 213A120 120 0 0 1 69.673 239Z"/>
+  </g>
+</svg>
