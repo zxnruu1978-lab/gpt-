@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="32 32 256 256" role="img" aria-labelledby="title description">
+  <title id="title">Маяк — иконка</title>
+  <desc id="description">Компактный знак маяка с открытой звездой и двумя лучами.</desc>
+  <circle id="sky" cx="160" cy="160" r="120" fill="#172840"/>
+  <g id="lighthouse" fill="#D6AD60">
+    <path id="roof" d="M111 78 160 47 209 78Z"/>
+    <path id="star" d="M160 85Q165 102 185 107Q165 112 160 129Q155 112 135 107Q155 102 160 85Z"/>
+    <path id="beam-left" d="M64.758 87 121 100V114L44.627 127A120 120 0 0 1 64.758 87Z"/>
+    <path id="beam-right" d="M255.242 87 199 100V114L275.373 127A120 120 0 0 0 255.242 87Z"/>
+    <path id="tower" d="M108 138H212L204 155H186L189.45 170 122.62 203.41 134 155H116Z"/>
+    <path id="base" d="M117 228 194 189.5 204 232Q161 250 113 244Z"/>
+    <path id="wave" d="M64 232C132 285 204 247 269.982 208A120 120 0 0 1 64 232Z"/>
+  </g>
+</svg>
