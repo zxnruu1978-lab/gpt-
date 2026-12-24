@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1512" />
+    <title>MLRX® Studio — графика, моушн, UX/UI</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="preload" href="/art/ring.webp" as="image" />
+    <link rel="preload" href="/art/morpho.glb" as="fetch" crossorigin />
+    <script type="module" src="/src/site.js"></script>
+  </head>
+  <body>
+    <svg
+      style="position: absolute; width: 0; height: 0"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M2 12H21M12.5 3.5 21 12l-8.5 8.5" fill="none" stroke="currentColor" stroke-width="1.85" />
+      </symbol>
+      <symbol id="cross" viewBox="0 0 24 24">
+        <path d="M1 12H23M12 1V23" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </symbol>
+      <symbol id="logo" viewBox="0 0 142 37">
+        <g fill="currentColor" transform="translate(9,4) skewX(-15)">
+          <path d="M0 29V0H14L18 17 23 0H37V29H27V13L22 29H14L10 13V29Z M39 0H50V21H62V29H39Z" />
+          <path
+            fill-rule="evenodd"
+            d="M64 29V0H84C98 0 97 15 90 18L96 29H84L79 20H75V29ZM75 7V13H81C85 13 85 7 81 7Z"
+          />
+          <path d="M92 0H105L110 8 116 0H128L116 14 128 29H114L109 21 103 29H91L103 14Z" />
+        </g>
+      </symbol>
+    </svg>
+    <header>
+      <a href="#home" aria-label="MLRX — в начало" class="brand"
+        ><svg><use href="#logo" /></svg
+      ></a>
+      <nav>
+        <a href="#works">Работы</a><a href="#services">Услуги</a><a href="#studio">О студии</a
+        ><a href="#order">Контакты</a>
+      </nav>
+      <a class="pill top-cta" href="#order"
+        >Обсудить проект<svg class="icon ne"><use href="#arrow" /></svg
+      ></a>
+    </header>
+    <main>
+      <section id="home">
+        <div class="splash"></div>
+        <div class="hero-copy">
+          <div class="availability mono"><i></i> Открыты для проектов</div>
+          <h1 aria-label="MLRX Studio">
+            <span><em>MLRX</em><b>®</b></span
+            ><span><em>STUDIO</em></span>
+          </h1>
+          <p>Студия графического дизайна и моушна.<br />Создаём визуал для брендов и креаторов.</p>
+          <a href="#works" class="pill primary"
+            >Смотреть работы<svg class="icon se"><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div
+          class="morpho"
+          tabindex="0"
+          role="group"
+          aria-label="Трёхмерная бабочка. Вращайте мышью или стрелками на клавиатуре."
+        ></div>
+        <a class="scroll mono" href="#works"
+          ><svg class="icon down"><use href="#arrow" /></svg> Листайте вниз</a
+        >
+        <div class="editions" aria-label="Цветовые варианты модели">
+          <button class="round" data-color="-1" aria-label="Предыдущий цвет">
+            <svg class="icon left"><use href="#arrow" /></svg>
+          </button>
+          <span class="mono" aria-live="polite"><strong>01</strong><i></i>03</span>
+          <button class="round" data-color="1" aria-label="Следующий цвет">
+            <svg class="icon"><use href="#arrow" /></svg>
+          </button>
+        </div>
+      </section>
+      <section id="works" class="light inset">
+        <div class="locator mono"><span>02 / 06</span><span>Избранные проекты</span></div>
+        <div class="work-head">
+          <h2>Работы<sup>08</sup></h2>
+          <div class="filters"></div>
+        </div>
+        <div class="gallery"></div>
+      </section>
+      <section id="motion">
+        <div class="stage">
+          <div class="locator mono"><span>03 / 06</span><span>Моушн-графика</span></div>
+          <div class="timeline-art" aria-hidden="true">
+            <div class="circ"></div>
+            <div class="kinetic">MORPHO</div>
+            <div class="echo">MLRX</div>
+          </div>
+          <div class="live" aria-hidden="true"></div>
+          <div class="player">
+            <button class="round play" aria-label="Приостановить анимацию"><i></i></button>
+            <div>
+              <h3>Morpho</h3>
+              <span class="mono">3D / Motion</span>
+            </div>
+            <input type="range" min="0" max="1200" value="0" aria-label="Позиция в ролике" />
+            <span class="mono"><time>00:00</time> / 00:12</span>
+          </div>
+        </div>
+      </section>
+      <section id="services" class="light inset">
+        <div class="locator mono"><span>04 / 06</span><span>Направления</span></div>
+        <div class="service-main">
+          <div>
+            <h2>Услуги</h2>
+            <p>Берёмся за отдельные задачи<br />и оформление проектов целиком.</p>
+          </div>
+          <div class="list"></div>
+        </div>
+        <div class="bar mono">
+          <span>MLRX® STUDIO</span><span>Графика &nbsp; / &nbsp; 3D &nbsp; / &nbsp; Моушн</span>
+        </div>
+      </section>
+      <section id="studio" class="inset">
+        <div class="locator mono"><span>05 / 06</span><span>MLRX® Studio</span></div>
+        <div class="about">
+          <div>
+            <h2>О студии</h2>
+            <p>
+              Мы — MLRX. Объединяем иллюстрацию, типографику и 3D, чтобы у вашего проекта был узнаваемый
+              визуальный стиль.
+            </p>
+            <p>
+              Вместе выбираем направление на первых эскизах. Затем собираем композицию, работаем со светом и
+              движением. Передаём готовую графику и исходники.
+            </p>
+            <a class="pill primary" href="#order"
+              >Обсудить проект<svg class="icon ne"><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <div class="study" aria-hidden="true">
+            <div class="wire"></div>
+            <div class="mono">Morpho / MLRX Studio</div>
+          </div>
+        </div>
+      </section>
+      <section id="order" class="inset">
+        <div class="locator mono"><span>06 / 06</span><span>Контакты</span></div>
+        <div class="order-grid">
+          <div>
+            <h2>Обсудим<br />проект<span>?</span></h2>
+            <p>Расскажите о вашей задаче и оставьте<br />контакт для обратной связи.</p>
+          </div>
+          <form novalidate>
+            <fieldset>
+              <legend>Что нужно сделать?</legend>
+              <div class="tags"></div>
+            </fieldset>
+            <label class="field"
+              ><input
+                autocomplete="name"
+                name="name"
+                placeholder="Ваше имя"
+                aria-label="Ваше имя"
+                maxlength="90"
+                required
+            /></label>
+            <label class="field"
+              ><input
+                name="contact"
+                placeholder="Telegram (@username) или email"
+                aria-label="Telegram или email"
+                maxlength="160"
+                required
+            /></label>
+            <label class="field">
+              <textarea
+                name="brief"
+                placeholder="О проекте, сроках и бюджете"
+                aria-label="Описание проекта"
+                maxlength="1800"
+              ></textarea>
+            </label>
+            <div class="error" role="alert"></div>
+            <button class="pill primary" type="submit">
+              Отправить заявку<svg class="icon ne"><use href="#arrow" /></svg>
+            </button>
+          </form>
+          <div class="done" hidden role="status">
+            <h3>Заявка принята</h3>
+            <p></p>
+            <button class="pill" type="button">
+              Новая заявка<svg class="icon"><use href="#cross" /></svg>
+            </button>
+          </div>
+        </div>
+        <footer>
+          <a class="brand" aria-label="В начало" href="#home"
+            ><svg><use href="#logo" /></svg></a
+          ><span class="mono">© MLRX STUDIO 2026</span
+          ><a href="#home" class="back"
+            >Наверх<svg class="icon up"><use href="#arrow" /></svg
+          ></a>
+        </footer>
+      </section>
+    </main>
+    <dialog aria-labelledby="project-title">
+      <div class="dialog-wrap">
+        <button class="round close" aria-label="Закрыть">
+          <svg class="icon"><use href="#cross" /></svg>
+        </button>
+        <button class="round prev" aria-label="Предыдущая работа">
+          <svg class="icon left"><use href="#arrow" /></svg>
+        </button>
+        <img alt="" class="full" />
+        <button class="round next" aria-label="Следующая работа">
+          <svg class="icon"><use href="#arrow" /></svg>
+        </button>
+        <div class="details">
+          <div>
+            <h3 id="project-title"></h3>
+            <p></p>
+          </div>
+          <span class="mono"></span
+          ><button class="pill primary order-this">
+            Заказать похожее<svg class="icon ne"><use href="#arrow" /></svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

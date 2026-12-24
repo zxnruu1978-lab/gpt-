@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MLRX® Studio — студия дизайна и моушна</title>
+    <link rel="icon" href="/mark.svg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #ebebe0;
+        height: 100dvh;
+        width: 100vw;
+        display: grid;
+        place-items: center;
+      }
+      main {
+        width: var(--w);
+        height: var(--h);
+        position: relative;
+        overflow: hidden;
+        border-radius: 14px;
+        box-shadow:
+          0 12px 32px #1e1e1726,
+          0 30px 70px -18px #1313102b;
+        background: #060606;
+      }
+      iframe {
+        position: absolute;
+        inset: 0;
+        border: 0;
+        transform-origin: top left;
+        transform: scale(var(--scale));
+        width: 1512px;
+        height: 945px;
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      function fit() {
+        const margin = Math.min(36, Math.min(innerWidth, innerHeight) * 0.037)
+        const scale = Math.min((innerWidth - 2 * margin) / 1512, (innerHeight - 2 * margin) / 945, 1)
+        const root = document.documentElement.style
+        root.setProperty('--scale', scale)
+        root.setProperty('--w', 1512 * scale + 'px')
+        root.setProperty('--h', 945 * scale + 'px')
+      }
+      fit()
+      window.addEventListener('resize', fit)
+    </script>
+    <main>
+      <iframe
+        src="/studio.html"
+        title="MLRX Studio — портфолио и заказ дизайна"
+        width="1512"
+        height="945"
+      ></iframe>
+    </main>
+    <script>
+      const frame = document.querySelector('iframe')
+      frame.onload = () => frame.contentWindow.focus()
+      window.addEventListener(
+        'wheel',
+        (e) => {
+          if (!e.ctrlKey) frame.contentWindow.scrollBy({ top: e.deltaY })
+        },
+        { passive: true },
+      )
+    </script>
+  </body>
+</html>
